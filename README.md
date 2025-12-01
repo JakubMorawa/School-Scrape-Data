@@ -1,4 +1,4 @@
-## 📊 School Data Analysis
+## 📊 School Scrape Data
 
 ![screenshot](DataScoreVSMath.png)
 
